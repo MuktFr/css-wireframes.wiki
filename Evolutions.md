@@ -17,4 +17,5 @@ Objectif : utiliser des noms de classes plus courts et plus faciles à utiliser.
 
 ## Responsive
 
-Réfléchir à l'ajout du responsive (pour les helpers notamment, par exemple : marge en haut uniquement sur bureau, etc.)
+Réfléchir à la prise en charge du responsive (pour les helpers notamment, par exemple : marge en haut uniquement sur bureau, etc.).
+Combien de breakpoint ? Quel syntaxe pour les noms de classes ?
