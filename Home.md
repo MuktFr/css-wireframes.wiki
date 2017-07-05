@@ -1,3 +1,3 @@
 Welcome to the css-wireframes wiki!
 
-[Réflexions pour le ticket #1 : classes moins verbeuses](classnames)
+[Notes pour les évolutions possibles](Evolutions)
