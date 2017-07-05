@@ -16,7 +16,7 @@ Est-ce qu'on laisse tomber complètement le BEM, ou alors juste à la marge ?
 | wf-block wf-block--[COULEUR] | wf-block [COULEUR] ||
 | wf-block__label | wf-label ||
 
-### Marges
+### Marges (margin/padding)
 
 | Avant | Après | Commentaire |
 |-------|-------|-------------|
