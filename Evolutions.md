@@ -16,7 +16,7 @@ Est-ce qu'on laisse tomber complètement le BEM, ou alors juste à la marge ?
 | wf-margin--bottom | margin-bottom | |
 | wf-margin--top | margin-left | |
 | wf-margin--right | margin-right | |
-| wf-margin--left--large | margin-left-xl | Taille des marges. Réfléchir aux modificateurs possibles : xs, sm, md, lg, xl |
+| wf-margin--left--large | margin-left-xl | Réfléchir aux modificateurs possibles : xs, sm, md, lg, xl |
 
 ## Responsive
 
