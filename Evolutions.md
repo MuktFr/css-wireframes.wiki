@@ -7,6 +7,7 @@ Notes pour les évolutions futures.
 Objectif : utiliser des noms de classes plus courts et plus faciles à utiliser.
 
 | Avant | Après | Commentaire |
+|-------|-------|-------------|
 | wf-margin--all | margin | marge partout |
 | wf-margin--top | margin-top | |
 | wf-margin--bottom | margin-bottom | |
