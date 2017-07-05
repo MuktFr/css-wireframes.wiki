@@ -7,6 +7,15 @@ Notes pour les évolutions futures.
 Objectif : utiliser des noms de classes plus courts et plus faciles à utiliser, cf. [ticket n°1](https://github.com/LesDeveloppementsDurables/css-wireframes/issues/1)  
 Est-ce qu'on laisse tomber complètement le BEM, ou alors juste à la marge ?
 
+### Blocks
+
+| Avant | Après | Commentaire |
+|-------|-------|-------------|
+| wf-block wf-block--crossed | wf-block crossed ||
+| wf-block wf-block--fill | wf-block fill ||
+| wf-block wf-block--[COULEUR] | wf-block [COULEUR] ||
+| wf-block__label | wf-label ||
+
 ### Marges
 
 | Avant | Après | Commentaire |
