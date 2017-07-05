@@ -7,7 +7,7 @@ Notes pour les évolutions futures.
 Objectif : utiliser des noms de classes plus courts et plus faciles à utiliser, cf. [ticket n°1](https://github.com/LesDeveloppementsDurables/css-wireframes/issues/1)  
 Est-ce qu'on laisse tomber complètement le BEM, ou alors juste à la marge ?
 
-### Blocks
+### Blocs
 
 | Avant | Après | Commentaire |
 |-------|-------|-------------|
@@ -25,7 +25,7 @@ Est-ce qu'on laisse tomber complètement le BEM, ou alors juste à la marge ?
 | wf-margin--bottom | margin-bottom | |
 | wf-margin--top | margin-left | |
 | wf-margin--right | margin-right | |
-| wf-margin--left--large | margin-left-xl | Réfléchir aux modificateurs possibles : xs, sm, md, lg, xl |
+| wf-margin--left--large | margin-left-xl | Modificateurs : xs, sm, md, lg, xl |
 
 ## Responsive
 
